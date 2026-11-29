@@ -1,0 +1,364 @@
+cid,metal,name,country,status
+CID001105,Tin,Malaysia Smelting Corporation (MSC),MALAYSIA,Conformant
+CID001314,Tin,"O.M. Manufacturing (Thailand) Co., Ltd.",THAILAND,Conformant
+CID001898,Tin,Thaisarco,THAILAND,Conformant
+CID002158,Tin,"Yunnan Chengfeng Non-ferrous Metals Co., Ltd.",CHINA,Conformant
+CID001182,Tin,Minsur,PERU,Conformant
+CID001453,Tin,PT Mitra Stania Prima,INDONESIA,Conformant
+CID001070,Tin,"China Tin Group Co., Ltd.",CHINA,Conformant
+CID000468,Tin,Fenix Metals,POLAND,Conformant
+CID002773,Tin,Aurubis Beerse,BELGIUM,Conformant
+CID001337,Tin,Operaciones Metalurgicas S.A.,BOLIVIA,Conformant
+CID003387,Tin,"Luna Smelter, Ltd.",RWANDA,Conformant
+CID001539,Tin,Rui Da Hung,TAIWAN,Conformant
+CID001173,Tin,Mineracao Taboca S.A.,BRAZIL,Conformant
+CID000292,Tin,Alpha,UNITED STATES OF AMERICA,Conformant
+CID001305,Tin,Novosibirsk Tin Combine,RUSSIAN FEDERATION,Sanctioned
+CID002570,Tin,CV Ayi Jaya,INDONESIA,Non-Conformant
+CID002500,Tin,Melt Metais e Ligas S.A.,BRAZIL,Closed
+CID000616,Tantalum,Global Advanced Metals Boyertown,UNITED STATES OF AMERICA,Conformant
+CID000914,Tantalum,"JiuJiang JinXin Nonferrous Metals Co., Ltd.",CHINA,Conformant
+CID001163,Tantalum,"Metallurgical Products India Pvt., Ltd.",INDIA,Conformant
+CID001891,Tantalum,"TANIOBIS Co., Ltd.",THAILAND,Conformant
+CID002544,Tantalum,TANIOBIS Smelting GmbH & Co. KG,GERMANY,Conformant
+CID002504,Tantalum,"D Block Metals, LLC",UNITED STATES OF AMERICA,Conformant
+CID001969,Tantalum,Ulba Metallurgical Plant JSC,KAZAKHSTAN,Conformant
+CID000291,Tantalum,AMG Brasil,BRAZIL,Conformant
+CID001076,Tantalum,F&X Electro-Materials Ltd.,CHINA,Conformant
+CID002492,Tantalum,"Hengyang King Xing Lifeng New Materials Co., Ltd.",CHINA,Conformant
+CID001769,Tantalum,Solikamsk Magnesium Works OAO,RUSSIAN FEDERATION,Sanctioned
+CID000568,Tungsten,Global Tungsten & Powders LLC,UNITED STATES OF AMERICA,Conformant
+CID002082,Tungsten,"Xiamen Tungsten Co., Ltd.",CHINA,Conformant
+CID002320,Tungsten,"Xiamen Tungsten (H.C.) Co., Ltd.",CHINA,Conformant
+CID002541,Tungsten,H.C. Starck Tungsten GmbH,GERMANY,Conformant
+CID002044,Tungsten,Wolfram Bergbau und Hutten AG,AUSTRIA,Conformant
+CID000105,Tungsten,Kennametal Huntsville,UNITED STATES OF AMERICA,Conformant
+CID000966,Tungsten,Kennametal Fallon,UNITED STATES OF AMERICA,Conformant
+CID002645,Tungsten,"Ganzhou Haichuang Tungsten Co., Ltd.",CHINA,Conformant
+CID000218,Tungsten,"Ganzhou Seadragon W & Mo Co., Ltd.",CHINA,Conformant
+CID002589,Tungsten,Niagara Refining LLC,UNITED STATES OF AMERICA,Conformant
+CID003407,Tungsten,"Lianyou Metals Co., Ltd.",TAIWAN,Conformant
+CID002641,Tungsten,"China Molybdenum Tungsten Co., Ltd.",CHINA,Conformant
+CID002724,Tungsten,Unecha Refractory Metals Plant,RUSSIAN FEDERATION,Sanctioned
+CID001204,Tungsten,Moliren Ltd.,RUSSIAN FEDERATION,Sanctioned
+CID001149,Gold,Metalor Technologies S.A.,SWITZERLAND,Conformant
+CID002243,Gold,Metalor USA Refining Corporation,UNITED STATES OF AMERICA,Conformant
+CID000707,Gold,Heraeus Metals Hong Kong Ltd.,CHINA,Conformant
+CID000711,Gold,Heraeus Germany GmbH Co. KG,GERMANY,Conformant
+CID000185,Gold,CCR Refinery - Glencore Canada Corporation,CANADA,Conformant
+CID000113,Gold,Aurubis AG,GERMANY,Conformant
+CID000019,Gold,"Aida Chemical Industries Co., Ltd.",JAPAN,Conformant
+CID000157,Gold,Boliden Ronnskar,SWEDEN,Conformant
+CID001352,Gold,MKS PAMP SA,SWITZERLAND,Conformant
+CID002003,Gold,Valcambi S.A.,SWITZERLAND,Conformant
+CID000058,Gold,AngloGold Ashanti Corrego do Sitio Mineracao,BRAZIL,Conformant
+CID001798,Gold,"Sumitomo Metal Mining Co., Ltd.",JAPAN,Conformant
+CID001875,Gold,Tanaka Kikinzoku Kogyo K.K.,JAPAN,Conformant
+CID000077,Gold,Argor-Heraeus S.A.,SWITZERLAND,Conformant
+CID001512,Gold,Rand Refinery (Pty) Ltd.,SOUTH AFRICA,Conformant
+CID001193,Gold,Mitsubishi Materials Corporation,JAPAN,Conformant
+CID002290,Gold,SAFINA A.S.,CZECHIA,Conformant
+CID000359,Gold,DSC (Do Sung Corporation),"KOREA, REPUBLIC OF",Conformant
+CID001955,Gold,T.C.A S.p.A,ITALY,Conformant
+CID002763,Gold,8853 S.p.A.,ITALY,Active
+CID000493,Gold,JSC Uralelectromed,RUSSIAN FEDERATION,Sanctioned
+CID000929,Gold,JSC Novosibirsk Refinery,RUSSIAN FEDERATION,Sanctioned
+CID002561,Gold,Emirates Gold DMCC,UNITED ARAB EMIRATES,Non-Conformant
+CID002850,Gold,AU Traders and Refiners,SOUTH AFRICA,Non-Conformant
+CID000228,Tin,"Chenzhou Yunxiang Mining and Metallurgy Co., Ltd.",CHINA,Conformant
+CID000244,Tin,"Chifeng Dajingzi Tin Industry Co., Ltd.",CHINA,Conformant
+CID000309,Tin,PT Aries Kencana Sejahtera,INDONESIA,Conformant
+CID000313,Tin,PT Premium Tin Indonesia,INDONESIA,Conformant
+CID000402,Tin,Dowa,JAPAN,Conformant
+CID000438,Tin,EM Vinto,BOLIVIA,Conformant
+CID000448,Tin,Estanho de Rondonia S.A.,BRAZIL,Conformant
+CID000538,Tin,"Gejiu Non-Ferrous Metal Processing Co., Ltd.",CHINA,Conformant
+CID000555,Tin,"Gejiu Zili Mining And Metallurgy Co., Ltd.",CHINA,Non-Conformant
+CID000760,Tin,"Huichang Jinshunda Tin Co., Ltd.",CHINA,Conformant
+CID000942,Tin,Gejiu Kai Meng Industry and Trade LLC,CHINA,Non-Conformant
+CID001142,Tin,"Metallic Resources, Inc.",UNITED STATES OF AMERICA,Conformant
+CID001191,Tin,Mitsubishi Materials Corporation,JAPAN,Conformant
+CID001231,Tin,Jiangxi New Nanshan Technology Ltd.,CHINA,Conformant
+CID001399,Tin,PT Artha Cipta Langgeng,INDONESIA,Conformant
+CID001402,Tin,PT Babel Inti Perkasa,INDONESIA,Conformant
+CID001406,Tin,PT Babel Surya Alam Lestari,INDONESIA,Conformant
+CID001421,Tin,PT Belitung Industri Sejahtera,INDONESIA,Non-Conformant
+CID001428,Tin,PT Bukit Timah,INDONESIA,Conformant
+CID001458,Tin,PT Prima Timah Utama,INDONESIA,Conformant
+CID001460,Tin,PT Refined Bangka Tin,INDONESIA,Conformant
+CID001463,Tin,PT Sariwiguna Binasentosa,INDONESIA,Conformant
+CID001468,Tin,PT Stanindo Inti Perkasa,INDONESIA,Conformant
+CID001471,Tin,PT Timah Nusantara,INDONESIA,Conformant
+CID001477,Tin,PT Timah Tbk Kundur,INDONESIA,Conformant
+CID001482,Tin,PT Timah Tbk Mentok,INDONESIA,Conformant
+CID001486,Tin,PT Tommy Utama,INDONESIA,Closed
+CID001490,Tin,PT Tinindo Inter Nusa,INDONESIA,Conformant
+CID001493,Tin,PT Cipta Persada Mulia,INDONESIA,Conformant
+CID001758,Tin,Soft Metais Ltda.,BRAZIL,Conformant
+CID002036,Tin,White Solder Metalurgia e Mineracao Ltda.,BRAZIL,Conformant
+CID002180,Tin,Yunnan Tin Company Limited,CHINA,Conformant
+CID002455,Tin,CV Venus Inti Perkasa,INDONESIA,Conformant
+CID002468,Tin,Magnu's Minerais Metais e Ligas Ltda.,BRAZIL,Conformant
+CID002503,Tin,PT ATD Makmur Mandiri Jaya,INDONESIA,Conformant
+CID002517,Tin,"O.M. Manufacturing Philippines, Inc.",PHILIPPINES,Conformant
+CID002593,Tin,PT Rajehan Ariq,INDONESIA,Conformant
+CID002706,Tin,Resind Industria e Comercio Ltda.,BRAZIL,Conformant
+CID002756,Tin,Super Ligas,BRAZIL,Conformant
+CID002774,Tin,Aurubis Berango,SPAIN,Conformant
+CID002816,Tin,PT Sukses Inti Makmur,INDONESIA,Conformant
+CID002834,Tin,"Thai Nguyen Mining and Metallurgy Co., Ltd.",VIET NAM,Conformant
+CID002835,Tin,PT Menara Cipta Mulia,INDONESIA,Conformant
+CID002844,Tin,"HuiChang Hill Tin Industry Co., Ltd.",CHINA,Closed
+CID002849,Tin,Modeltech Sdn Bhd,MALAYSIA,Non-Conformant
+CID003116,Tin,"Guangdong Hanhe Non-Ferrous Metal Co., Ltd.",CHINA,Conformant
+CID003190,Tin,"Chifeng Dajingzi Tin Industry Co., Ltd.",CHINA,Conformant
+CID003205,Tin,PT Bangka Serumpun,INDONESIA,Conformant
+CID003208,Tin,Pongpipat Company Limited,MYANMAR,Non-Conformant
+CID003325,Tin,Tin Technology & Refining,UNITED STATES OF AMERICA,Conformant
+CID003356,Tin,"Dongguan CiEXPO Environmental Engineering Co., Ltd.",CHINA,Non-Conformant
+CID003379,Tin,"Ma'anshan Weitai Tin Co., Ltd.",CHINA,Closed
+CID003381,Tin,PT Rajawali Rimba Perkasa,INDONESIA,Conformant
+CID003409,Tin,PRECIOUS MINERALS AND SMELTING LIMITED,INDIA,Active
+CID003449,Tin,PT Mitra Sukses Globalindo,INDONESIA,Conformant
+CID003486,Tin,CRM Fundicion de Metales S.L.,SPAIN,Conformant
+CID003524,Tin,CRM Synergies,SPAIN,Conformant
+CID003582,Tin,Fabrica Auricchio Industria e Comercio Ltda.,BRAZIL,Conformant
+CID003831,Tin,DS Myanmar,MYANMAR,Active
+CID003868,Tin,PT Putera Sarana Shakti (PT PSS),INDONESIA,Conformant
+CID000092,Tantalum,"Asaka Riken Co., Ltd.",JAPAN,Closed
+CID000211,Tantalum,"Changsha South Tantalum Niobium Co., Ltd.",CHINA,Conformant
+CID000456,Tantalum,Exotech Inc.,UNITED STATES OF AMERICA,Conformant
+CID000460,Tantalum,F&X Electro-Materials Ltd.,CHINA,Conformant
+CID000917,Tantalum,"Jiujiang Zhongao Tantalum & Niobium Co., Ltd.",CHINA,Conformant
+CID000973,Tantalum,KEMET de Mexico,MEXICO,Conformant
+CID001175,Tantalum,Mineracao Taboca S.A.,BRAZIL,Conformant
+CID001192,Tantalum,"Mitsui Mining and Smelting Co., Ltd.",JAPAN,Conformant
+CID001200,Tantalum,NPM Silmet AS,ESTONIA,Conformant
+CID001277,Tantalum,"Ningxia Orient Tantalum Industry Co., Ltd.",CHINA,Conformant
+CID001508,Tantalum,QuantumClean,UNITED STATES OF AMERICA,Conformant
+CID001522,Tantalum,"Yanling Jincheng Tantalum & Niobium Co., Ltd.",CHINA,Conformant
+CID001869,Tantalum,"Taki Chemical Co., Ltd.",JAPAN,Conformant
+CID001890,Tantalum,Telex Metals,UNITED STATES OF AMERICA,Conformant
+CID002307,Tantalum,Jiangxi Tuohong New Raw Material,CHINA,Conformant
+CID002505,Tantalum,FIR Metals & Resource Ltd.,CHINA,Conformant
+CID002506,Tantalum,"Jiujiang Tanbre Co., Ltd.",CHINA,Conformant
+CID002508,Tantalum,"XinXing HaoRong Electronic Material Co., Ltd.",CHINA,Conformant
+CID002512,Tantalum,"Jiangxi Dinghai Tantalum & Niobium Co., Ltd.",CHINA,Conformant
+CID002539,Tantalum,KEMET Blue Powder,UNITED STATES OF AMERICA,Closed
+CID002545,Tantalum,TANIOBIS GmbH,GERMANY,Conformant
+CID002547,Tantalum,H.C. Starck Hermsdorf GmbH,GERMANY,Conformant
+CID002548,Tantalum,H.C. Starck Inc.,UNITED STATES OF AMERICA,Closed
+CID002549,Tantalum,"TANIOBIS Japan Co., Ltd.",JAPAN,Conformant
+CID002550,Tantalum,TANIOBIS Smelting GmbH & Co. KG,GERMANY,Conformant
+CID002557,Tantalum,Global Advanced Metals Aizu,JAPAN,Conformant
+CID002558,Tantalum,Resind Industria e Comercio Ltda.,BRAZIL,Conformant
+CID002707,Tantalum,Resind Industria e Comercio Ltda.,BRAZIL,Conformant
+CID002842,Tantalum,Jiangxi Tuohong New Raw Material,CHINA,Conformant
+CID003583,Tantalum,"RFH Yancheng Jinye New Material Technology Co., Ltd.",CHINA,Conformant
+CID003926,Tantalum,5D Production OU,ESTONIA,Active
+CID000004,Tungsten,A.L.M.T. Corp.,JAPAN,Conformant
+CID000258,Tungsten,"Chongyi Zhangyuan Tungsten Co., Ltd.",CHINA,Conformant
+CID000499,Tungsten,"Fujian Ganmin RareMetal Co., Ltd.",CHINA,Conformant
+CID000766,Tungsten,"Hunan Chenzhou Mining Co., Ltd.",CHINA,Conformant
+CID000769,Tungsten,"Hunan Jintai New Material Co., Ltd.",CHINA,Conformant
+CID000825,Tungsten,"Japan New Metals Co., Ltd.",JAPAN,Conformant
+CID000875,Tungsten,"Ganzhou Huaxing Tungsten Products Co., Ltd.",CHINA,Conformant
+CID001889,Tungsten,"Tejing (Vietnam) Tungsten Co., Ltd.",VIET NAM,Closed
+CID002011,Tungsten,"Vietnam Youngsun Tungsten Industry Co., Ltd.",VIET NAM,Closed
+CID002095,Tungsten,"Xinhai Rendan Shaoguan Tungsten Co., Ltd.",CHINA,Closed
+CID002313,Tungsten,"Jiangxi Minmetals Gao'an Non-ferrous Metals Co., Ltd.",CHINA,Closed
+CID002315,Tungsten,"Ganzhou Jiangwu Ferrotungsten Co., Ltd.",CHINA,Conformant
+CID002316,Tungsten,"Jiangxi Yaosheng Tungsten Co., Ltd.",CHINA,Conformant
+CID002317,Tungsten,"Jiangxi Xinsheng Tungsten Industry Co., Ltd.",CHINA,Conformant
+CID002318,Tungsten,"Jiangxi Tonggu Non-ferrous Metallurgical & Chemical Co., Ltd.",CHINA,Conformant
+CID002319,Tungsten,"Malipo Haiyu Tungsten Co., Ltd.",CHINA,Conformant
+CID002321,Tungsten,"Jiangxi Gan Bei Tungsten Co., Ltd.",CHINA,Conformant
+CID002494,Tungsten,"Ganzhou Seadragon W & Mo Co., Ltd.",CHINA,Conformant
+CID002502,Tungsten,Asia Tungsten Products Vietnam Ltd.,VIET NAM,Conformant
+CID002513,Tungsten,"Hunan Shizhuyuan Nonferrous Metals Co., Ltd. Chenzhou Tungsten Products Branch",CHINA,Conformant
+CID002542,Tungsten,H.C. Starck Smelting GmbH & Co. KG,GERMANY,Conformant
+CID002543,Tungsten,Masan High-Tech Materials,VIET NAM,Conformant
+CID002551,Tungsten,"Jiangwu H.C. Starck Tungsten Products Co., Ltd.",CHINA,Conformant
+CID002579,Tungsten,"Hunan Chuangda Vanadium Tungsten Co., Ltd. Wuji",CHINA,Closed
+CID002647,Tungsten,ACL Metais Eireli,BRAZIL,Non-Conformant
+CID002649,Tungsten,"Hydrometallurg, JSC",RUSSIAN FEDERATION,Sanctioned
+CID002815,Tungsten,South-East Nonferrous Metal Company Limited of Hengyang City,CHINA,Conformant
+CID002827,Tungsten,"Philippine Chuangxin Industrial Co., Inc.",PHILIPPINES,Conformant
+CID002830,Tungsten,"Xinfeng Huarui Tungsten & Molybdenum New Material Co., Ltd.",CHINA,Conformant
+CID002833,Tungsten,"Woltech Korea Co., Ltd.","KOREA, REPUBLIC OF",Closed
+CID002843,Tungsten,JSC Kirovgrad Hard Alloys Plant,RUSSIAN FEDERATION,Sanctioned
+CID002845,Tungsten,Moliren Ltd.,RUSSIAN FEDERATION,Sanctioned
+CID003182,Tungsten,"Hunan Litian Tungsten Industry Co., Ltd.",CHINA,Conformant
+CID003388,Tungsten,"KGETS Co., Ltd.","KOREA, REPUBLIC OF",Closed
+CID003401,Tungsten,"Fujian Xinlu Tungsten Co., Ltd.",CHINA,Conformant
+CID003408,Tungsten,JSC Kirovgrad Hard Alloys Plant,RUSSIAN FEDERATION,Sanctioned
+CID003416,Tungsten,NPP Niobium Kazakhstan,KAZAKHSTAN,Active
+CID003417,Tungsten,Cronimet Brasil Ltda,BRAZIL,Conformant
+CID003427,Tungsten,Artek LLC,RUSSIAN FEDERATION,Sanctioned
+CID003468,Tungsten,"CNMC (Guangxi) PGMA Co., Ltd.",CHINA,Active
+CID003609,Tungsten,"Fujian Jinxin Tungsten Co., Ltd.",CHINA,Conformant
+CID003612,Tungsten,OOO Technolom 2,RUSSIAN FEDERATION,Sanctioned
+CID003614,Tungsten,OOO Technolom 1,RUSSIAN FEDERATION,Sanctioned
+CID003643,Tungsten,LLC Vostok,RUSSIAN FEDERATION,Sanctioned
+CID003662,Tungsten,"YUDU ANSHENG TUNGSTEN CO., LTD.",CHINA,Closed
+CID003978,Tungsten,"HANNAE FOR T Co., Ltd.","KOREA, REPUBLIC OF",Conformant
+CID003993,Tungsten,Tungsten Vietnam Joint Stock Company,VIET NAM,Conformant
+CID004034,Tungsten,"DONGKUK INDUSTRIES CO., LTD.","KOREA, REPUBLIC OF",Conformant
+CID004056,Tungsten,"Shinwon Tungsten (Foshan) Co., Ltd.",CHINA,Conformant
+CID004397,Tungsten,"Lianyou Resources Co., Ltd.",TAIWAN,Conformant
+CID004430,Tungsten,Philippine Bonanza Industrial Corp.,PHILIPPINES,Active
+CID000015,Gold,Advanced Chemical Company,UNITED STATES OF AMERICA,Conformant
+CID000035,Gold,Agosi AG,GERMANY,Conformant
+CID000041,Gold,Almalyk Mining and Metallurgical Complex (AMMC),UZBEKISTAN,Conformant
+CID000082,Gold,Asahi Pretec Corp.,JAPAN,Conformant
+CID000090,Gold,"Asaka Riken Co., Ltd.",JAPAN,Conformant
+CID000128,Gold,Bangko Sentral ng Pilipinas (Central Bank of the Philippines),PHILIPPINES,Conformant
+CID000176,Gold,C. Hafner GmbH + Co. KG,GERMANY,Conformant
+CID000180,Gold,Caridad,MEXICO,Non-Conformant
+CID000189,Gold,Cendres + Metaux S.A.,SWITZERLAND,Closed
+CID000197,Gold,"Yunnan Copper Industry Co., Ltd.",CHINA,Non-Conformant
+CID000233,Gold,Chimet S.p.A.,ITALY,Conformant
+CID000264,Gold,Chugai Mining,JAPAN,Conformant
+CID000328,Gold,Daye Non-Ferrous Metals Mining Ltd.,CHINA,Non-Conformant
+CID000362,Gold,DODUCO Contacts and Refining GmbH,GERMANY,Closed
+CID000401,Gold,Dowa,JAPAN,Conformant
+CID000425,Gold,"Eco-System Recycling Co., Ltd. East Plant",JAPAN,Conformant
+CID000522,Gold,Fidelity Printers and Refiners Ltd.,ZIMBABWE,Non-Conformant
+CID000651,Gold,"Guoda Safina High-Tech Environmental Refinery Co., Ltd.",CHINA,Closed
+CID000671,Gold,"Hangzhou Fuchunjiang Smelting Co., Ltd.",CHINA,Non-Conformant
+CID000689,Gold,HeeSung Metal Ltd.,"KOREA, REPUBLIC OF",Conformant
+CID000694,Gold,Heimerle + Meule GmbH,GERMANY,Conformant
+CID000767,Gold,"Hunan Chenzhou Mining Co., Ltd.",CHINA,Non-Conformant
+CID000773,Gold,"Hunan Guiyang yinxing Nonferrous Smelting Co., Ltd.",CHINA,Non-Conformant
+CID000778,Gold,"HwaSeong CJ CO., LTD.","KOREA, REPUBLIC OF",Closed
+CID000801,Gold,"Inner Mongolia Qiankun Gold and Silver Refinery Share Co., Ltd.",CHINA,Conformant
+CID000807,Gold,"Ishifuku Metal Industry Co., Ltd.",JAPAN,Conformant
+CID000814,Gold,Istanbul Gold Refinery,TURKEY,Conformant
+CID000823,Gold,Japan Mint,JAPAN,Conformant
+CID000855,Gold,"Jiangxi Copper Co., Ltd.",CHINA,Conformant
+CID000920,Gold,Asahi Refining USA Inc.,UNITED STATES OF AMERICA,Conformant
+CID000924,Gold,Asahi Refining Canada Ltd.,CANADA,Conformant
+CID000927,Gold,JSC Ekaterinburg Non-Ferrous Metal Processing Plant,RUSSIAN FEDERATION,Sanctioned
+CID000937,Gold,"JX Nippon Mining & Metals Co., Ltd.",JAPAN,Conformant
+CID000956,Gold,Kazakhmys Smelting LLC,KAZAKHSTAN,Non-Conformant
+CID000957,Gold,Kazzinc,KAZAKHSTAN,Conformant
+CID000969,Gold,Kennecott Utah Copper LLC,UNITED STATES OF AMERICA,Conformant
+CID000981,Gold,"Kojima Chemicals Co., Ltd.",JAPAN,Conformant
+CID001029,Gold,Kyrgyzaltyn JSC,KYRGYZSTAN,Non-Conformant
+CID001032,Gold,L'azurde Company For Jewelry,SAUDI ARABIA,Closed
+CID001056,Gold,"Lingbao Gold Co., Ltd.",CHINA,Non-Conformant
+CID001058,Gold,"Lingbao Jinyuan Tonghui Refinery Co., Ltd.",CHINA,Non-Conformant
+CID001078,Gold,LS MnM Inc.,"KOREA, REPUBLIC OF",Conformant
+CID001093,Gold,"Luoyang Zijin Yinhui Gold Refinery Co., Ltd.",CHINA,Non-Conformant
+CID001113,Gold,Materion,UNITED STATES OF AMERICA,Conformant
+CID001119,Gold,"Matsuda Sangyo Co., Ltd.",JAPAN,Conformant
+CID001147,Gold,Metalor Technologies (Suzhou) Ltd.,CHINA,Conformant
+CID001152,Gold,Metalor Technologies (Hong Kong) Ltd.,CHINA,Conformant
+CID001153,Gold,"Metalor Technologies (Singapore) Pte., Ltd.",SINGAPORE,Conformant
+CID001157,Gold,Metalurgica Met-Mex Penoles S.A. De C.V.,MEXICO,Conformant
+CID001161,Gold,Metalurgica Penoles,MEXICO,Conformant
+CID001188,Gold,"Mitsui Mining and Smelting Co., Ltd.",JAPAN,Conformant
+CID001220,Gold,Nadir Metal Rafineri San. Ve Tic. A.S.,TURKEY,Conformant
+CID001236,Gold,Navoi Mining and Metallurgical Combinat,UZBEKISTAN,Conformant
+CID001259,Gold,"Nihon Material Co., Ltd.",JAPAN,Conformant
+CID001322,Gold,"Ohura Precious Metal Industry Co., Ltd.",JAPAN,Conformant
+CID001325,Gold,OJSC The Gulidov Krasnoyarsk Non-Ferrous Metals Plant (OJSC Krastsvetmet),RUSSIAN FEDERATION,Sanctioned
+CID001326,Gold,OJSC Krastsvetmet,RUSSIAN FEDERATION,Sanctioned
+CID001362,Gold,"Penglai Penggang Gold Industry Co., Ltd.",CHINA,Non-Conformant
+CID001386,Gold,Prioksky Plant of Non-Ferrous Metals,RUSSIAN FEDERATION,Sanctioned
+CID001397,Gold,PT Aneka Tambang (Persero) Tbk,INDONESIA,Conformant
+CID001498,Gold,PX Precinox S.A.,SWITZERLAND,Conformant
+CID001534,Gold,Royal Canadian Mint,CANADA,Conformant
+CID001546,Gold,Sabin Metal Corp.,UNITED STATES OF AMERICA,Closed
+CID001555,Gold,Samduck Precious Metals,"KOREA, REPUBLIC OF",Conformant
+CID001562,Gold,Samwon Metals Corp.,"KOREA, REPUBLIC OF",Closed
+CID001585,Gold,SEMPSA Joyeria Plateria S.A.,SPAIN,Conformant
+CID001619,Gold,"Shandong Tiancheng Biological Gold Industrial Co., Ltd.",CHINA,Non-Conformant
+CID001622,Gold,"Shandong Zhaojin Gold & Silver Refinery Co., Ltd.",CHINA,Conformant
+CID001736,Gold,"Sichuan Tianze Precious Metals Co., Ltd.",CHINA,Conformant
+CID001756,Gold,SOE Shyolkovsky Factory of Secondary Precious Metals,RUSSIAN FEDERATION,Sanctioned
+CID001761,Gold,Solar Applied Materials Technology Corp.,TAIWAN,Conformant
+CID001810,Gold,"Super Dragon Technology Co., Ltd.",TAIWAN,Non-Conformant
+CID001909,Gold,"Great Wall Precious Metals Co., Ltd. of CBPM",CHINA,Non-Conformant
+CID001916,Gold,"The Refinery of Shandong Gold Mining Co., Ltd.",CHINA,Conformant
+CID001938,Gold,"Tokuriki Honten Co., Ltd.",JAPAN,Conformant
+CID001947,Gold,"Tongling Nonferrous Metals Group Co., Ltd.",CHINA,Non-Conformant
+CID001977,Gold,Umicore Brasil Ltda.,BRAZIL,Closed
+CID001980,Gold,Umicore S.A. Business Unit Precious Metals Refining,BELGIUM,Conformant
+CID001993,Gold,"United Precious Metal Refining, Inc.",UNITED STATES OF AMERICA,Conformant
+CID002030,Gold,Western Australian Mint (T/a The Perth Mint),AUSTRALIA,Conformant
+CID002100,Gold,"Yamakin Co., Ltd.",JAPAN,Conformant
+CID002129,Gold,"Yokohama Metal Co., Ltd.",JAPAN,Conformant
+CID002224,Gold,Zhongyuan Gold Smelter of Zhongjin Gold Corporation,CHINA,Conformant
+CID002282,Gold,Morris and Watson,NEW ZEALAND,Non-Conformant
+CID002314,Gold,Umicore Precious Metals Thailand,THAILAND,Conformant
+CID002459,Gold,Geib Refining Corporation,UNITED STATES OF AMERICA,Conformant
+CID002509,Gold,"MMTC-PAMP India Pvt., Ltd.",INDIA,Conformant
+CID002511,Gold,KGHM Polska Miedz S.A.,POLAND,Conformant
+CID002515,Gold,Fidelity Printers,ZIMBABWE,Non-Conformant
+CID002516,Gold,"Singway Technology Co., Ltd.",TAIWAN,Non-Conformant
+CID002525,Gold,Al Etihad Gold Refinery DMCC,UNITED ARAB EMIRATES,Non-Conformant
+CID002527,Gold,Kaloti Precious Metals,UNITED ARAB EMIRATES,Non-Conformant
+CID002560,Gold,Sudan Gold Refinery,SUDAN,Non-Conformant
+CID002563,Gold,Kyrgyzaltyn,KYRGYZSTAN,Non-Conformant
+CID002567,Gold,Fujairah Gold FZC,UNITED ARAB EMIRATES,Non-Conformant
+CID002580,Gold,T.C.A S.p.A,ITALY,Conformant
+CID002582,Gold,REMONDIS PMR B.V.,NETHERLANDS,Conformant
+CID002584,Gold,Fujairah Gold,UNITED ARAB EMIRATES,Non-Conformant
+CID002587,Gold,Tony Goetz NV,BELGIUM,Non-Conformant
+CID002605,Gold,"Korea Zinc Co., Ltd.","KOREA, REPUBLIC OF",Conformant
+CID002606,Gold,Marsam Metals,BRAZIL,Conformant
+CID002615,Gold,TOO Tau-Ken-Altyn,KAZAKHSTAN,Conformant
+CID002708,Gold,"Abington Reldan Metals, LLC",UNITED STATES OF AMERICA,Conformant
+CID002750,Gold,Sichuan Tianze Precious Metals,CHINA,Conformant
+CID002760,Gold,L'Orfebre S.A.,ANDORRA,Conformant
+CID002761,Gold,SAAMP,FRANCE,Conformant
+CID002762,Gold,Italpreziosi,ITALY,Conformant
+CID002765,Gold,Bangalore Refinery,INDIA,Conformant
+CID002777,Gold,K-Gold Refinery,THAILAND,Active
+CID002778,Gold,WIELAND Edelmetalle GmbH,GERMANY,Conformant
+CID002779,Gold,Ogussa Osterreichische Gold- und Silber-Scheideanstalt GmbH,AUSTRIA,Conformant
+CID002852,Gold,"Gansu Seemine Material Hi-Tech Co., Ltd.",CHINA,Non-Conformant
+CID002853,Gold,Sai Refinery,INDIA,Active
+CID002857,Gold,Modeltech Sdn Bhd,MALAYSIA,Non-Conformant
+CID002863,Gold,Bangalore Refinery,INDIA,Conformant
+CID002865,Gold,K.A. Rasmussen,NORWAY,Closed
+CID002867,Gold,Degussa Sonne / Mond Goldhandel GmbH,GERMANY,Closed
+CID002872,Gold,Pease & Curren,UNITED STATES OF AMERICA,Closed
+CID002893,Gold,Jianyuan Refinery,CHINA,Closed
+CID002918,Gold,"SungEel HiMetal Co., Ltd.","KOREA, REPUBLIC OF",Conformant
+CID002919,Gold,Planta Recuperadora de Metales SpA,CHILE,Conformant
+CID002920,Gold,ABC Refinery Pty Ltd.,AUSTRALIA,Conformant
+CID002973,Gold,Safimet S.p.A,ITALY,Conformant
+CID003153,Gold,State Research Institute Center for Physical Sciences and Technology,LITHUANIA,Non-Conformant
+CID003185,Gold,African Gold Refinery,UGANDA,Sanctioned
+CID003186,Gold,Gold Coast Refinery,GHANA,Non-Conformant
+CID003189,Gold,NH Recytech Company,"KOREA, REPUBLIC OF",Conformant
+CID003195,Gold,"DS PRETECH Co., Ltd.","KOREA, REPUBLIC OF",Conformant
+CID003206,Gold,Qwik-Gold Refinery,INDIA,Non-Conformant
+CID003324,Gold,"QINGDAO SHANGZHENG METAL CO., LTD.",CHINA,Active
+CID003348,Gold,Dijllah Gold Refinery FZC,UNITED ARAB EMIRATES,Non-Conformant
+CID003382,Gold,CGR Metalloys Pvt Ltd.,INDIA,Non-Conformant
+CID003383,Gold,Sovereign Metals,INDIA,Non-Conformant
+CID003421,Gold,C.I Metales Procesados Industriales SAS,COLOMBIA,Conformant
+CID003424,Gold,"Eco-System Recycling Co., Ltd. North Plant",JAPAN,Conformant
+CID003425,Gold,"Eco-System Recycling Co., Ltd. West Plant",JAPAN,Conformant
+CID003461,Gold,Augmont Enterprises Private Limited,INDIA,Conformant
+CID003463,Gold,Kundan Care Products Ltd.,INDIA,Non-Conformant
+CID003487,Gold,Emerald Jewel Industry India Limited (Unit 1),INDIA,Conformant
+CID003488,Gold,Emerald Jewel Industry India Limited (Unit 2),INDIA,Conformant
+CID003489,Gold,Emerald Jewel Industry India Limited (Unit 3),INDIA,Conformant
+CID003490,Gold,Emerald Jewel Industry India Limited (Unit 4),INDIA,Conformant
+CID003497,Gold,K.L.A.G. Edelmetallhandel,GERMANY,Active
+CID003500,Gold,Alexy Metals,UNITED STATES OF AMERICA,Non-Conformant
+CID003529,Gold,"Sancus ZFS (L'Orfebre, SA)",COLOMBIA,Conformant
+CID003540,Gold,Sellem Industries Ltd.,MAURITANIA,Non-Conformant
+CID003548,Gold,MD Overseas,INDIA,Non-Conformant
+CID003557,Gold,Metallix Refining Inc.,UNITED STATES OF AMERICA,Conformant
+CID003575,Gold,Metal Concentrators SA (Pty) Ltd.,SOUTH AFRICA,Conformant
+CID003615,Gold,Weeks Refining,UNITED STATES OF AMERICA,Active
+CID003641,Gold,Gold by Gold Colombia,COLOMBIA,Conformant
+CID003663,Gold,Dongwu Gold Group,CHINA,Non-Conformant
+CID003945,Gold,Attero Recycling Pvt Ltd,INDIA,Active
+CID004010,Gold,Coimpa Industrial Ltda,BRAZIL,Conformant
+CID004403,Gold,Gorna Gold Refinery,GHANA,Active
